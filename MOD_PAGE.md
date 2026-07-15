@@ -12,16 +12,6 @@ Color-Coded Prompts
 
 Color-codes untouched, opened, empty, locked, and unlocked interaction prompts, with a customizable Use-key highlight. Clearer UI with no loot or gameplay changes.
 
-## Suggested listing settings
-
-- **Categories:** UI, Quality of Life, and/or Tools & Utilities (use the closest options available)
-- **Game version:** V3
-- **Server-side:** Server & Client Side
-- **Dependencies:** None
-- **Comments:** On
-- **Adult content:** Off
-- **Link:** https://github.com/iotshelnik/Color-Coded-Prompts
-
 ## Description
 
 ### See every interaction state at a glance
