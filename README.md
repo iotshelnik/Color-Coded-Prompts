@@ -1,16 +1,33 @@
 # Color-Coded Prompts
 
-A lightweight prompt-visibility mod for **7 Days to Die V3**. It adds clear,
-color-coded interaction states without changing loot, zombies, corpses, or gameplay.
+![Color-Coded Prompts featured artwork](media/color-coded-prompts-featured-1280x720.png)
 
-- Green — untouched containers and unlocked interactions
-- Orange — previously opened containers
-- Gray — empty containers
-- Red-orange — locked interactions
-- Sky blue — the Use-key hint, such as `(E)`
+**Know what you are looking at before you press the key.** Color-Coded Prompts is a
+lightweight UI and accessibility mod for **7 Days to Die V3**. It gives interaction
+prompts clear, consistent colors so untouched, opened, empty, locked, and unlocked
+objects can be recognized at a glance.
 
-The colors use the colorblind-safe Okabe–Ito palette. The Use-key color follows your
-key binding and can be customized.
+The mod only changes prompt presentation. It does not alter loot tables, containers,
+zombies, corpses, progression, or gameplay balance.
+
+## Prompt colors
+
+- Green - untouched containers and unlocked interactions
+- Orange - previously opened containers
+- Gray - empty containers
+- Red-orange - locked interactions
+- Sky blue - the Use-key hint, such as `(E)`
+
+The state colors are based on the colorblind-safe Okabe–Ito palette. The sky-blue
+Use-key highlight follows the player's current key binding and can be customized.
+
+## Features
+
+- Quickly distinguish untouched, opened, and empty containers.
+- See locked and unlocked interactions more clearly.
+- Highlight the active Use-key hint without hard-coding a specific key.
+- Customize the Use-key color through the included localization file.
+- Keep the original loot and gameplay behavior unchanged.
 
 ## Installation
 
@@ -19,15 +36,51 @@ key binding and can be customized.
 3. Turn Easy Anti-Cheat off; coloring the Use-key hint requires the included Harmony DLL.
 4. For multiplayer, install the mod on the server and every connecting client.
 
+This is a **server-and-client-side** mod with no additional mod dependencies.
+
 Do not install this alongside UndeadLoot Revived or another mod that recolors prompt or
 loot text. UndeadLoot Revived already includes the same feature, and the mods edit the
 same localization keys.
 
+## Compatibility
+
+- Designed for **7 Days to Die V3**.
+- Requires Easy Anti-Cheat to be disabled.
+- Install on the server and all clients for multiplayer.
+- Do not combine it with mods that replace the same prompt/localization entries.
+
 ## Customizing colors
 
-Open `ColorCodedPrompts/Config/Localization.csv` in a text editor. Change
-`activateKeyColor` to any six-digit RGB hex value, with or without `#`. The state colors
-are the six-digit values inside square brackets on the other rows.
+1. Close the game.
+2. Open `7 Days To Die/Mods/ColorCodedPrompts/Config/Localization.csv` in a plain-text
+   editor.
+3. Replace the desired six-digit RGB hex value:
+
+| Prompt element | Localization row | Default hex |
+| --- | --- | --- |
+| Use-key hint | `activateKeyColor` | `56B4E9` |
+| Untouched container | `lootTooltipNew` and `lootEntity` | `009E73` |
+| Opened container | `lootTooltipTouched` | `E69F00` |
+| Empty container | `lootTooltipEmpty` | `7F7F7F` |
+| Locked interaction | `tooltipLocked` | `D55E00` |
+| Unlocked interaction | `tooltipUnlocked` | `009E73` |
+
+For example, to make the Use-key hint purple, change:
+
+```csv
+activateKeyColor,56B4E9
+```
+
+to:
+
+```csv
+activateKeyColor,AA66FF
+```
+
+For the other rows, replace only the six characters inside the color brackets, such as
+changing `[009E73]` to `[AA66FF]`. Do not remove `{0}`, `{1}`, `[-]`, or any other text
+from the row. Save the file and restart the game. In multiplayer, use the same edited
+file on the server and every client.
 
 ## Building from source
 
