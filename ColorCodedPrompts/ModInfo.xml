@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Standalone prompt colors extracted from UndeadLoot Revived. Requires EAC off. -->
+<xml>
+	<Name value="ColorCodedPrompts" />
+	<DisplayName value="Color-Coded Prompts" />
+	<Description value="Color-codes interaction states and the Use-key hint without changing loot or gameplay. Requires EAC off." />
+	<Author value="iotshelnik" />
+	<Website value="https://github.com/iotshelnik/Color-Coded-Prompts" />
+	<Version value="1.0.0" />
+</xml>

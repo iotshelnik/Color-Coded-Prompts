@@ -1,0 +1,9 @@
+# Build output
+src/bin/
+src/obj/
+bin/
+obj/
+*.user
+
+# Release archives are attached to GitHub Releases
+*.zip
