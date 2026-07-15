@@ -21,6 +21,22 @@ zombies, corpses, progression, or gameplay balance.
 The state colors are based on the colorblind-safe Okabe–Ito palette. The sky-blue
 Use-key highlight follows the player's current key binding and can be customized.
 
+## In-game examples
+
+| Untouched | Opened | Empty |
+| --- | --- | --- |
+| ![An untouched reinforced chest with a green prompt](media/prompt-untouched-container.png) | ![An opened reinforced chest with an orange prompt](media/prompt-opened-container.png) | ![An empty reinforced chest with a gray prompt](media/prompt-empty-container.png) |
+
+| Unlocked | Locked |
+| --- | --- |
+| ![An unlocked door with a green prompt and blue Use-key hint](media/prompt-unlocked-door.png) | ![A locked door with a red-orange prompt and blue Use-key hint](media/prompt-locked-door.png) |
+
+The Use-key hint is also highlighted in container and switch prompts:
+
+| Container prompt | Switch prompt |
+| --- | --- |
+| ![A locked reinforced chest with a blue Use-key hint](media/prompt-locked-container.png) | ![A switch prompt with a blue Use-key hint](media/prompt-use-key-switch.png) |
+
 ## Features
 
 - Quickly distinguish untouched, opened, and empty containers.
